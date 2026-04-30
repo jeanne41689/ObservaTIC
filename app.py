@@ -202,7 +202,7 @@ elif choix=="Espace Administrateur":
                 st.header(" Réinitialiser les données")
                 admin_id= st.session_state.get('user_id', 'general')
     
-                url_public = f"https://votre-app.streamlit.app/?form={admin_id}"
+                url_public = f"https://24g2903-mbenda-njoundje-annaelle-christina.streamlit.app/?form={admin_id}"
     
                 st.info("Copiez ce lien et envoyez-le aux établissements pour collecter des données directement dans votre base :")
                 st.code(url_public) 
